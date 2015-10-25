@@ -14,7 +14,7 @@
       A CLAUSE is equal to 1 BEAT
       ACTIONS are composed of 1+ CLAUSES (ie SENTENCES)
       PARAGRAPHS are composed of 1+ SENTENCES
-       A PARAGRAPH always has a BEGINNING, MIDDLE, and END (met through search, attribute-tagging)
+       A PARAGRAPH always has a BEGINNING, MIDDLE, and an END (met through search, attribute-tagging)
       SCENES are composed of 1+ ACTIONS
       SEQUENCES are composed of 1+ SCENES
         Each SEQUENCE undergoes a REVERSAL of emotion for the characters
