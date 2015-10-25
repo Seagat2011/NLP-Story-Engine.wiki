@@ -53,8 +53,9 @@
         ] Goal : Julie swam across the lake, reversal (+), beats: 4, scenes: 1, sequences: 1, story: 1 
         
       This NLP Story engine takes an EVENT (eg a clause), comprised of a single BEAT
-        and expands the EVENT, and BEATS therein, in a balanced way, using VERB TENSOR EXPANSION, 
-        until the BEATS create a STORY EVENT of desired length 
+        and expands the EVENT, and BEATS therein, in a balanced way, 
+        from End (low entropy) to Beginning (higher entropy),
+        using VERB TENSOR EXPANSION, until the BEATS create a STORY EVENT of desired length 
         
       An NLP Story engine exploits the use of VERB TENSOR EXPANSION
       
@@ -76,3 +77,5 @@
       mentor.js   - javascript / driver
       README      - description
       GNU LICENSE - license of user's distribution / ownership rights
+
+<a href=https://github.com/Seagat2011/NLP-Story-Engine/archive/master.zip>DOWNLOAD PROJECT<a>
