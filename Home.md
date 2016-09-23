@@ -59,8 +59,30 @@
         
       An NLP Story engine exploits the use of VERB TENSOR EXPANSION
       
-      The reverse can also be used to create a summarization tool
+      The reverse can also be used to instantiate a summarization tool
 
+## NLP-Story-Engine
+Natural Language Processor interfaced to Wikipedia (JavaScript/JSON) and WordNet 3.0 (JavaScript/JSON) used to generate 1,000-4,000 page juggernaut novels, and 4,000+ page jarganaut.  
+  
+### Cantis Juggernaut
+A cantis juggernaut is a self-defined corpus or corpora that is composed >90% or entirely by a machine (includes directing, acting, film score, story concept, dialogue) with 0 human intervention.  
+
+-IMAX feature film 2.5-4 hours  
+-novel 1000-4000 pages  
+-symphony 2.5-4 hours  
+ 
+### Cantis Jarganaut
+A cantis jarganaut is a comprehensive corpus or corpora considered impossible for any human or team of humans to accomplish without considerable effort:  
+
+-IMAX feature film 4+ hours  
+-novel 4000+ pages  
+-symphony 4+ hours  
+  
+See wikipedia  
+https://en.wikipedia.org/wiki/Cantis_juggernaut  
+https://en.wikipedia.org/wiki/Cantis_jarganaut  
+  
+  
 ### ABOUT FILES 
       M1.js       - knowledgebase:
                     (hasa) relational database - offline 2015 Wikipedia (JavaScript/JSON) (open-source 51 GB) +
