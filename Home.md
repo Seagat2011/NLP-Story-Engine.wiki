@@ -73,8 +73,8 @@ A cantis juggernaut is a corpus or corpora that is composed >90% by a machine or
 -novel 1000-4000 pages  
 -symphony 2.5-4 hours  
  
-### Cantis Jarganaut
-A cantis jarganaut is a corpus or corpora that is composed >90% by a machine or team of machines (including directing, acting, film score, story concept, dialogue) with 0 human intervention, considered impossible for any human or team of humans to accomplish without considerable effort:  
+### Cantis Jarganaut ( Titan )  
+A cantis titan is a corpus or corpora that is composed >90% by a machine or team of machines (including directing, acting, film score, story concept, dialogue) with 0 human intervention, considered impossible for any human or team of humans to accomplish without considerable effort:  
 
 -IMAX feature film 4+ hours  
 -novel 4000+ pages  
